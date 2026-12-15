@@ -1,0 +1,39 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+ℹ [1357/1358] Built OneSided (2.3s)
+info: OneSided.lean:536:0: OneSided.obstruction.{u_1} {G : Type u_1} [Group G] [Countable G] (hi : ¬(OneSided.fc G).FiniteIndex)
+  (F : ℕ → Finset G) : ∃ u, ¬OneSided.Rectangle {x | ∃ i, x ∈ OneSided.shift (F i) (u i)}
+info: OneSided.lean:537:0: OneSided.classification.{u_1} {G : Type u_1} [Group G] [Countable G] (F : ℕ → Finset G)
+  (hne : ∀ (n : ℕ), (F n).Nonempty) (hl : OneSided.Left F) (mrr : OneSided.TwoSidedResult G) :
+  (OneSided.Forces OneSided.Left ↔ (OneSided.fc G).FiniteIndex) ∧
+    (OneSided.Forces OneSided.Right ↔ (OneSided.fc G).FiniteIndex)
+info: OneSided.lean:538:0: OneSided.Example.counterexample :
+  (OneSided.Left OneSided.Example.levels ∧ OneSided.Right OneSided.Example.levels) ∧
+    ¬OneSided.Forces OneSided.Left ∧ ¬OneSided.Forces OneSided.Right
+info: OneSided.lean:539:0: 'OneSided.place' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OneSided.lean:540:0: 'OneSided.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OneSided.lean:541:0: 'OneSided.left_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OneSided.lean:542:0: 'OneSided.left_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OneSided.lean:543:0: 'OneSided.side_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OneSided.lean:544:0: 'OneSided.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OneSided.lean:545:0: 'OneSided.neither' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OneSided.lean:546:0: 'OneSided.finite_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OneSided.lean:547:0: 'OneSided.Example.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1358 jobs).
+OneSided.obstruction.{u_1} {G : Type u_1} [Group G] [Countable G] (hi : ¬(OneSided.fc G).FiniteIndex)
+  (F : ℕ → Finset G) : ∃ u, ¬OneSided.Rectangle {x | ∃ i, x ∈ OneSided.shift (F i) (u i)}
+OneSided.classification.{u_1} {G : Type u_1} [Group G] [Countable G] (F : ℕ → Finset G)
+  (hne : ∀ (n : ℕ), (F n).Nonempty) (hl : OneSided.Left F) (mrr : OneSided.TwoSidedResult G) :
+  (OneSided.Forces OneSided.Left ↔ (OneSided.fc G).FiniteIndex) ∧
+    (OneSided.Forces OneSided.Right ↔ (OneSided.fc G).FiniteIndex)
+OneSided.Example.counterexample :
+  (OneSided.Left OneSided.Example.levels ∧ OneSided.Right OneSided.Example.levels) ∧
+    ¬OneSided.Forces OneSided.Left ∧ ¬OneSided.Forces OneSided.Right
+'OneSided.place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSided.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSided.left_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSided.left_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSided.side_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSided.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSided.neither' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSided.finite_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSided.Example.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

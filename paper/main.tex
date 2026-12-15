@@ -1,0 +1,269 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=1.12in,top=1.02in,bottom=1.08in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage[colorlinks=true,allcolors=blue,pdftitle={One-sided Folner density and infinite product sets},pdfauthor={Yuanhongde Wang}]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\FC}{\operatorname{FC}}
+\newcommand{\fol}{F\o lner}
+\newcommand{\dens}[1]{\overline d_{#1}}
+\newcommand{\conj}{\operatorname{Cl}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\texttt{#1}}}
+\pagestyle{myheadings}
+\markright{\normalfont\small\textsc{One-sided \fol\ density and infinite product sets}\hfill Y. Wang\quad}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{2pt}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries One-sided \fol\ density and infinite product sets\par}
+\vspace{12pt}
+{\large Yuanhongde Wang}\par
+\vspace{3pt}
+15 December 2026
+\end{center}
+\begin{abstract}
+We answer Question 8.8 of Kra, Moreira, Richter and Robertson. In a
+countably infinite amenable group, positive upper density along a left
+\fol\ sequence forces a product of two infinite sets exactly when the
+FC-centre has finite index. The same holds on the right. At infinite
+index, any prescribed sequence of finite sets admits right translates
+whose union contains no such product. At finite index $m$, a union of
+$m$ translates converts left \fol\ sequences to two-sided ones. We recover the sharp density factor $1/m$ associated with Solecki's comparison of translation densities.
+\end{abstract}
+
+\section{Which side is needed?}
+
+Let $G$ be a countably infinite amenable group. Write $BC=\{bc:b\in B,\ c\in C\}$
+and call this an infinite rectangle if both factors are infinite. No
+disjointness or injectivity assumption is imposed. For a sequence
+$F=(F_n)$ of finite nonempty sets in $G$, write
+\[
+  \dens{F}(A)=\limsup_{n\to\infty}\frac{|A\cap F_n|}{|F_n|}.
+\]
+For each fixed $g\in G$, the right and left \fol\ conditions are,
+respectively,
+\[
+  \frac{|F_ng\cap F_n|}{|F_n|}\longrightarrow 1
+  \qquad\text{and}\qquad
+  \frac{|F_n\cap gF_n|}{|F_n|}\longrightarrow 1 .
+\]
+These are (8.1) and (8.2) of \cite[Section 8.3]{K}. Moreira, Richter and
+Robertson \cite[Theorem 1.3]{M} proved that together they force an
+infinite rectangle in every $A$ with $\dens{F}(A)>0$. The issue of
+one-sided sequences, raised in \cite[Section 5]{M}, is Question 8.8 of \cite{K}.
+
+Let $H=\FC(G)$ consist of elements $d$ whose conjugacy class
+$\conj(d)=\{tdt^{-1}:t\in G\}$ is finite. This is a normal subgroup,
+since conjugating a product or an inverse conjugates its factors.
+\begin{theorem}\label{thm:main}
+The following are equivalent.
+\begin{enumerate}
+\setlength\itemsep{1pt}
+\item For every left \fol\ sequence $F$, every set of positive upper
+density along $F$ contains an infinite rectangle.
+\item The same assertion holds for every right \fol\ sequence.
+\item $[G:H]<\infty$.
+\end{enumerate}
+When the index is infinite, each one-sided assertion fails even at density one.
+\end{theorem}
+Inversion interchanges the two conditions, preserves the ratios upon
+inverting $A$ and $F_n$, and sends $BC$ to $C^{-1}B^{-1}$. It therefore
+suffices to treat left sequences.
+
+\newpage
+\section{An explicit obstruction}
+
+Here is a direct counterexample to the universal one-sided implications.
+Use the group of finitely supported permutations of $\{0,1,\ldots\}$,
+composed from right to left. Let $I_n=\{0,\ldots,n-1\}$ for $n\ge1$ and
+let $F_n$ be the permutations supported on $I_n$. These finite subgroups
+increase to $G$, so $G$ is countably infinite and $F$ is two-sided \fol.
+Put
+\[
+  q_n=\frac{n(n+1)}{2},\qquad J_n=q_n+I_n,\qquad
+  t_n=\prod_{i\in I_n}(i\ \ q_n+i).
+\]
+The transpositions have disjoint supports. Set $X_n=F_nt_n$ and
+$A=\bigcup_n X_n$. For fixed $g$, one has $gX_n=X_n$ as soon as
+$g\in F_n$. Hence $X$ is left \fol\ and $A$ has density one along $X$.
+
+For every $d\ne 1$, the set
+\begin{equation}\label{eq:pairs}
+  E_d(A)=\{x\in A:xd\in A\}
+\end{equation}
+is finite. Indeed, take $N$ with $d\in F_N$. If $x\in X_i$, $xd\in X_j$
+and $n=\max(i,j)\ge N$, then $x$ and $xd$ agree at $q_n$ since $d$
+fixes $q_n$. Every member of $X_n$ sends $q_n$ into $I_n$, while all
+earlier blocks fix $q_n$. Thus $i=j=n$. But then
+\[
+ d\in X_n^{-1}X_n=t_n^{-1}F_nt_n,
+\]
+whose elements are supported on $J_n$, disjoint from $I_n$. This
+contradicts $1\ne d\in F_n$. Thus only finitely many early blocks can
+contribute. If $BC\subseteq A$ and $c,c'\in C$ are distinct, then
+$Bc\subseteq E_{c^{-1}c'}(A)$, forcing $B$ finite.
+
+Consequently both hypotheses are needed for a guarantee uniform over
+all such groups. With neither hypothesis, even the constant sequence
+$F_n=A=\{1\}$ refutes the implication for every group. If one includes
+finite groups literally, taking $F_n=A=G$ shows that no choice of
+hypotheses suffices for them.
+
+\section{The infinite-index case}
+
+The essential feature of the example survives when some nonidentity
+elements have finite conjugacy classes. For $d\in H$ it may be
+impossible to make $E_d(A)$ finite. For example, if $d$ is central and
+$X$ is left \fol, then $X_nd=dX_n$ meets $X_n$ in a proportion tending
+to one. We therefore control intersections with cosets of $H$ separately.
+
+Paterson \cite[Lemma 3.1]{P} placed translates of finite sets while
+excluding a fixed difference. Solecki \cite[Theorem 5.1(ii)]{S}
+used a finite list of differences to separate translation densities.
+For a rectangle, the relevant differences are unknown in advance. We
+allow finitely many occurrences of each difference outside $H$, so we
+can introduce new constraints at every step.
+
+\begin{lemma}\label{lem:place}
+Let $G$ be any countably infinite group and $F_n$ any finite sets.
+There are $t_n\in G$ such that $A=\bigcup_n F_nt_n$ has finite $E_d(A)$
+for all $d\notin H$. If $[G:H]=\infty$, one can also arrange that
+every left coset of $H$ meets at most one block $F_nt_n$.
+\end{lemma}
+
+\newpage
+\begin{proof}
+Choose increasing finite sets $D_n$ exhausting $G$. When placing
+$F_nt$ let $S$ be the union of all earlier blocks. Put
+\[
+  P=S\cup SD_n\cup SD_n^{-1},\qquad
+  K=\begin{cases} H& [G:H]=\infty,\\ \{1\}&[G:H]<\infty.\end{cases}
+\]
+Thus $K$ has infinite index in either case. Require
+\begin{align}
+ ft&\notin pK &&(f\in F_n,\ p\in P),\label{eq:cross}\\
+ ftd&\ne f't &&(f,f'\in F_n,\ d\in D_n\setminus H).\label{eq:inside}
+\end{align}
+Each failure of \eqref{eq:cross} excludes the left coset $f^{-1}pK$.
+A failure of \eqref{eq:inside} requires $tdt^{-1}=f^{-1}f'$. If a
+solution $a$ exists, the solutions form $aC_G(d)$, a coset of infinite
+index since $|\conj(d)|=\infty$. By B.~H. Neumann's finite coset
+covering lemma \cite[Lemma 4.1]{N}, these finitely many cosets cannot
+cover $G$. Choose $t_n$ outside them.
+
+Fix $d\notin H$ and choose $N$ so that $d\in D_n$ for all $n\ge N$.
+If $x$ and $xd$ are in blocks with maximum index $n\ge N$, then either
+both are in block $n$, contradicting \eqref{eq:inside}, or one is
+earlier. In the latter case the later point belongs to $SD_n$ or
+$SD_n^{-1}$, contradicting \eqref{eq:cross}. Thus $E_d(A)$ lies in a
+finite union of finite sets. When $K=H$, the inclusion $S\subseteq P$
+in \eqref{eq:cross} gives the coset assertion.
+\end{proof}
+
+Suppose $[G:H]=\infty$ and $BC\subseteq A$ with $B,C$ infinite.
+Fix $c\in C$. Every $c'\in C$ gives an infinite set
+$Bc\subseteq E_{c^{-1}c'}(A)$, so $C\subseteq cH$. For any $b\in B$,
+the infinite row $bC$ lies in $A\cap bcH$, contained in one finite
+block. This contradiction proves the obstruction. Starting with any
+left \fol\ sequence $F$, use $X_n=F_nt_n$. For each $g$,
+\[
+  \frac{|X_n\cap gX_n|}{|X_n|}
+   =\frac{|(F_n\cap gF_n)t_n|}{|F_n|}
+   =\frac{|F_n\cap gF_n|}{|F_n|}.
+\]
+Thus $X$ is left \fol\ and witnesses density one for $A$.
+
+\section{The finite-index case}
+
+Suppose $m=[G:H]<\infty$. Choose a transversal $T$ for the right cosets
+$Hv$ with $1\in T$. For a left \fol\ sequence $F$ set $Y_n=F_nT$.
+As $F_n\subseteq Y_n$ and $|Y_n|\le m|F_n|$, we have
+\begin{equation}\label{eq:transfer}
+  \dens{Y}(A)\ge m^{-1}\dens{F}(A).
+\end{equation}
+Indeed, $|A\cap Y_n|\ge |A\cap F_n|$ at every index, so the
+inequality holds even before taking upper limits. It remains to prove
+that $Y$ is two-sided \fol.
+
+For finite $D\subset G$, let $L_n(D)$ consist of the points $x\in F_n$
+for which $dx\notin F_n$ for at least one $d\in D$. By the union bound,
+\[
+  |L_n(D)|\le \sum_{d\in D} \bigl(|F_n|-|F_n\cap dF_n|\bigr)
+  =o(|F_n|).
+\]
+
+\newpage
+Fix $g\in G$. Left multiplication by $g$ loses at most $m|L_n(\{g\})|$
+points of $Y_n$, since $g(xt)=(gx)t$. For the right side, for each
+$t\in T$ write $tg=h_tv_t$ with $h_t\in H$ and $v_t\in T$. Take the
+finite set $D=\bigcup_{t\in T}\conj(h_t)$. Whenever $x\in F_n\setminus
+L_n(D)$,
+\[
+  (xt)g=(xh_tx^{-1})xv_t\in F_nT .
+\]
+Thus all right losses lie in $L_n(D)T$, of size $o(|Y_n|)$. No
+disjointness of the translates is needed. The sequence $Y$ is
+two-sided \fol. If $\dens{F}(A)>0$, \eqref{eq:transfer} gives positive
+upper density along $Y$. Applying \cite[Theorem 1.3]{M} proves
+Theorem~\ref{thm:main}.
+
+Solecki \cite[Theorem 5.1]{S} identified the role of the
+index $m$ in comparing translation densities. The sharpness example follows
+from part (ii), which supplies a set containing a right
+translate of each finite set and admitting $m$ pairwise disjoint right
+translates. We give the argument using Lemma~\ref{lem:place} as well.
+
+\begin{corollary}
+Suppose $m=[G:H]<\infty$. Some $A\subseteq G$ has density one along a
+left \fol\ sequence and upper density at most $1/m$ along every right
+\fol\ sequence. Thus the factor in \eqref{eq:transfer} is optimal even
+with free choice of the two-sided sequence.
+\end{corollary}
+\begin{proof}
+Apply Lemma~\ref{lem:place} to a left \fol\ sequence, obtaining $A$ of
+density one along the translated sequence. For distinct $s,t\in T$ the
+sets $As$ and $At$ have finite intersection. Indeed, $as=bt$ with
+$a,b\in A$ implies $a\in E_{st^{-1}}(A)$, and $st^{-1}\notin H$.
+
+For any right \fol\ sequence $Z$, we have $|Z_n|\to\infty$. Otherwise
+along a bounded subsequence, all translations in a fixed finite set of
+size larger than the bound would eventually preserve $Z_n$ exactly,
+which is impossible by acting on a single point. Hence finite overlaps
+cost $o(|Z_n|)$ in total. Since $|As\cap Z_n|=|A\cap Z_ns^{-1}|=
+|A\cap Z_n|+o(|Z_n|)$ for each $s\in T$, summing gives
+$m|A\cap Z_n|\le |Z_n|+o(|Z_n|)$. This proves the upper bound.
+\end{proof}
+
+\paragraph{Verification.}
+The accompanying Lean file proves the obstruction and the classification,
+taking the two-sided implication as an explicit hypothesis. It also
+verifies both one-sided failures in the finitary permutation group via its
+trivial FC-centre. The explicit swaps in Section 2 are checked on finite
+prefixes in Python. The sharpness corollary is proved here on paper.
+
+\begingroup\small
+\begin{thebibliography}{K}
+\bibitem[K]{K} B. Kra, J. Moreira, F. K. Richter and D. Robertson.
+Infinite sumsets in sets with positive density.
+\emph{J. Amer. Math. Soc.} \textbf{37} (2024), 637--682.
+\doi{10.1090/jams/1030}.
+\bibitem[M]{M} J. Moreira, F. K. Richter and D. Robertson.
+A proof of a sumset conjecture of Erd\H{o}s.
+\emph{Ann. of Math.} (2) \textbf{189} (2019), 605--652.
+\doi{10.4007/annals.2019.189.2.4}.
+\bibitem[N]{N} B. H. Neumann. Groups covered by permutable subsets.
+\emph{J. London Math. Soc.} \textbf{29} (1954), 236--248.
+\doi{10.1112/jlms/s1-29.2.236}.
+\bibitem[P]{P} A. L. T. Paterson.
+\href{https://msp.org/pjm/1979/84-2/pjm-v84-n2-p11-s.pdf}{Amenable groups for which every topological left invariant mean is invariant}.
+\emph{Pacific J. Math.} \textbf{84} (1979), 391--397.
+\bibitem[S]{S} S. Solecki. Size of subsets of groups and Haar null sets.
+\emph{Geom. Funct. Anal.} \textbf{15} (2005), 246--273.
+\doi{10.1007/s00039-005-0505-z}.
+\end{thebibliography}
+\endgroup
+\end{document}

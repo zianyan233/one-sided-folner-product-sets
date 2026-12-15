@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the preprint when using this result or its verification files."
+type: software
+title: "One-sided Følner density and infinite product sets"
+version: "1.0.0"
+authors:
+  - family-names: "Wang"
+    given-names: "Yuanhongde"
+    website: "https://github.com/zianyan233"
+    orcid: "https://orcid.org/0009-0002-0915-1481"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "One-sided Følner density and infinite product sets"
+  authors:
+    - family-names: "Wang"
+      given-names: "Yuanhongde"
+      orcid: "https://orcid.org/0009-0002-0915-1481"
+  year: 2026

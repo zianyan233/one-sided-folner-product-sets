@@ -1,0 +1,14 @@
+Intervals 1..10000: I_n and J_n disjoint, all earlier supports below q_n
+S_1: q= 1  |X_n|=  1  prefix=  1  density=1
+S_2: q= 3  |X_n|=  2  prefix=  3  density=1
+S_3: q= 6  |X_n|=  6  prefix=  9  density=1
+S_4: q=10  |X_n|= 24  prefix= 33  density=1
+S_5: q=15  |X_n|=120  prefix=153  density=1
+S_6: q=21  |X_n|=720  prefix=873  density=1
+All 380628 distinct unordered pairs verified in the prefix
+All 15 adjacent-generator tests passed in both orientations
+Index 3, n=1: |F|=   81  |FT|=  243  unit loss=1/3  density after expansion=1/3
+Index 3, n=2: |F|=  375  |FT|= 1125  unit loss=1/5  density after expansion=1/3
+Index 3, n=4: |F|= 2187  |FT|= 6561  unit loss=1/9  density after expansion=1/3
+Index 3, n=7: |F|=10125  |FT|=30375  unit loss=1/15  density after expansion=1/3
+PASS (exact finite checks only)
