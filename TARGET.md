@@ -4,15 +4,11 @@
 
 ## Statement
 
-> Question 8.8. Let $G$ be an amenable group. Which of the assumptions (8.1), (8.2) on a sequence $(\Phi_N)_{N\in\Phi}$ of finite subsets of $G$ guarantee every $A\subset G$ satisfying (8.3) contains a product set $BC$ for infinite sets $B,C\subset G$?
-
-The text is transcribed with mathematical notation in TeX, including the printed subscript $N\in\Phi$. The limits [on the preceding page](https://par.nsf.gov/servlets/purl/10501685#page=43) use positive integer indices. For each fixed $g$, (8.1) asks for $|\Phi_N g\cap\Phi_N|/|\Phi_N|\to1$ and (8.2) for $|\Phi_N\cap g\Phi_N|/|\Phi_N|\to1$. The condition (8.3) is $\limsup_N |A\cap\Phi_N|/|\Phi_N|>0$. Groups here are countable. The paper treats the finite case separately.
+For one ordered product with two infinite factors, which of the two overlap assumptions guarantee that every positive-upper-density set contains such a product? The limits [on the preceding page](https://par.nsf.gov/servlets/purl/10501685#page=43) use positive integer indices. For each fixed $g$, (8.1) asks for $|\Phi_N g\cap\Phi_N|/|\Phi_N|\to1$ and (8.2) for $|\Phi_N\cap g\Phi_N|/|\Phi_N|\to1$. The condition (8.3) is $\limsup_N |A\cap\Phi_N|/|\Phi_N|>0$. Groups here are countable. The paper treats the finite case separately.
 
 ## Scope and search
 
-The question concerns a single ordered rectangle. The existing dihedral project on Question 8.7 concerns two orders simultaneously and is excluded. I checked the supplied repository list and the available lane targets (07–10). There were no target files for 01–06 or 11–12 in the shared directory.
-
-I searched the question number, the authors and the combinations “one-sided Følner sequences”, “left upper Banach density”, “infinite product sets”, “virtually FC” and “sumset conjecture” up to 15 December 2026. I found no prior resolution of the general one-sided question. Search coverage is incomplete and cannot certify priority.
+This is not the distinct two-order Question 8.7, nor the unrestricted multi-factor Question 8.6. I searched the question number, the authors and the combinations “one-sided Følner sequences”, “left upper Banach density”, “infinite product sets”, “virtually FC” and “sumset conjecture” up to 15 December 2026. I found no prior resolution of the general one-sided question. Search coverage is incomplete and cannot certify priority.
 
 * [Moreira–Richter–Robertson, Theorem 1.3 and §5](https://doi.org/10.4007/annals.2019.189.2.4) give the two-sided result. They also raise the one-sided question.
 * [Charamaras–Mountakis, §6](https://doi.org/10.1017/fms.2024.155) considers ordered pairs from a single sequence and shifts. Such a restriction on the factors matters here.

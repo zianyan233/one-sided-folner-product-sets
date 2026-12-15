@@ -1,6 +1,8 @@
 module
 
 public import Mathlib.GroupTheory.CosetCover
+public import Mathlib.GroupTheory.Subgroup.Centralizer
+public import Mathlib.Algebra.Group.Conj
 public import Mathlib.Tactic.Group
 
 /-!
@@ -46,8 +48,22 @@ def fc (G : Type*) [Group G] : Subgroup G where
 
 theorem small_centralizer {d : G} (hd : d ∉ fc G) :
     ¬ (Subgroup.centralizer ({d} : Set G)).FiniteIndex := by
-  rw [Subgroup.finiteIndex_iff, Subgroup.index_centralizer_eq_ncard]
-  exact fun h => hd (Set.finite_of_ncard_ne_zero h)
+  intro hi
+  let : (Subgroup.centralizer ({d} : Set G)).FiniteIndex := hi
+  obtain ⟨R, hR, _⟩ := (Subgroup.centralizer ({d} : Set G)).exists_isComplement_left 1
+  apply hd
+  change (conjugatesOf d).Finite
+  apply (hR.finite_left.image (fun a : G => a * d * a⁻¹)).subset
+  intro y hy
+  obtain ⟨t, rfl⟩ := isConj_iff.mp (show IsConj d y from hy)
+  let a : G := hR.toLeftFun t
+  have hc : a⁻¹ * t * d = d * (a⁻¹ * t) :=
+    Subgroup.mem_centralizer_singleton_iff.mp (hR.inv_toLeftFun_mul_mem t)
+  refine ⟨a, (hR.toLeftFun t).property, ?_⟩
+  calc
+    a * d * a⁻¹ = a * (d * (a⁻¹ * t)) * t⁻¹ := by group
+    _ = a * (a⁻¹ * t * d) * t⁻¹ := by rw [hc]
+    _ = t * d * t⁻¹ := by group
 
 /-- A finite family of forbidden equations, each confined to one coset. -/
 theorem avoid {ι : Type*} [Finite ι] (bad : ι → G → Prop)

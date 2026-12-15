@@ -4,7 +4,7 @@ Yuanhongde Wang · 15 December 2026 · [Paper](paper/main.pdf) · [TeX](paper/ma
 
 **Both sides are needed for a guarantee valid in every countably infinite amenable group.** For a fixed such group, either side alone works exactly when the subgroup of elements with finite conjugacy class has finite index.
 
-This answers [Question 8.8](https://par.nsf.gov/servlets/purl/10501685#page=44) of Kra, Moreira, Richter and Robertson, *Infinite sumsets in sets with positive density*, JAMS **37** (2024), 637–682. [Source and literature check](TARGET.md) · [DOI](https://doi.org/10.1090/jams/1030)
+**Problem Source:** This answers [Question 8.8](https://par.nsf.gov/servlets/purl/10501685#page=44) of Kra, Moreira, Richter and Robertson, *Infinite sumsets in sets with positive density*, JAMS **37** (2024), 637–682. [Source and literature check](TARGET.md) · [DOI](https://doi.org/10.1090/jams/1030)
 
 ## Result
 
@@ -36,14 +36,16 @@ The [script](verification/verify.py) checks the support inequalities through 10,
 
 ### Lean 4 and Mathlib
 
-The pinned project uses Lean 4.35.0 and Mathlib revision `56a005855ea17e0b0958f73ec801ae140b0a1679`. With Elan installed, fetch the required cache on first use, then build and print the axiom audit.
+The pinned project uses Lean 4.33.1 and Mathlib revision `0df444a360eaa60ab8c11dca51a86af692955474`. With Elan installed, fetch the required cache on first use, then build and print the axiom audit.
 
 ```sh
-./lean/locked.sh exe cache get Mathlib.GroupTheory.CosetCover Mathlib.Tactic.Group
-./lean/verify.sh
+cd lean
+lake exe cache get Mathlib.GroupTheory.CosetCover Mathlib.GroupTheory.Subgroup.Centralizer Mathlib.Algebra.Group.Conj Mathlib.Tactic.Group
+lake build OneSided
+lake env lean OneSided.lean
 ```
 
-The scripts change to the project directory and serialize Lake builds via `/tmp/math-sprint-lean-build.lock`. The [build transcript](lean/build.log) includes the theorem signatures and nine axiom reports.
+The source contains nine axiom probes. The positive implication explicitly assumes the published two-sided theorem; no axiom for it is added.
 
 | Declaration in `OneSided` | Scope |
 | --- | --- |
