@@ -21,5 +21,7 @@
   "abstract": "In a countably infinite amenable group, positive upper density along a left Følner sequence forces a product of two infinite sets exactly when the FC-centre has finite index. The same holds on the right. At infinite index, either one-sided density can equal one without any such product. This answers Question 8.8.",
   "aiDisclosure": "AI-assisted research preprint; the independent AI audit is not human peer review.",
   "verification": "Lean 4.33.1 verifies the classification using the published two-sided theorem as an explicit hypothesis; nine probes report only standard axioms. Exact Python checks verify finite examples and counting identities.",
-  "github": "https://github.com/zianyan233/one-sided-folner-product-sets"
+  "github": "https://github.com/zianyan233/one-sided-folner-product-sets",
+  "doi": "10.5281/zenodo.25223797",
+  "zenodoDoi": "10.5281/zenodo.25223797"
 }

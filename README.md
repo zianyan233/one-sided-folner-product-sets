@@ -1,5 +1,7 @@
 # One-sided Følner density and infinite product sets
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25223797.svg)](https://doi.org/10.5281/zenodo.25223797)
+
 Yuanhongde Wang · 15 December 2026 · [Paper](paper/main.pdf) · [TeX](paper/main.tex) · [Lean](lean/OneSided.lean) · [Independent AI review](REVIEW.md)
 
 **Both sides are needed for a guarantee valid in every countably infinite amenable group.** For a fixed such group, either side alone works exactly when the subgroup of elements with finite conjugacy class has finite index.
